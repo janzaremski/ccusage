@@ -187,19 +187,27 @@ When running `ccusage opencode session --json`, sessions that have a stored titl
 
 ```json
 {
-	"type": "session",
-	"data": [
+	"sessions": [
 		{
-			"session": "abc123-def",
+			"sessionId": "abc123-def",
 			"sessionName": "Refactor auth module",
-			"models": ["claude-sonnet-4-5-20250929"],
+			"modelsUsed": ["claude-sonnet-4-5-20250929"],
 			"inputTokens": 2775,
 			"outputTokens": 186645,
+			"cacheCreationTokens": 256,
+			"cacheReadTokens": 768,
 			"totalTokens": 190444,
-			"costUSD": 98.45,
-			"lastActivity": "2026-05-15T17:30:00.000Z"
+			"totalCost": 98.45
 		}
-	]
+	],
+	"totals": {
+		"inputTokens": 2775,
+		"outputTokens": 186645,
+		"cacheCreationTokens": 256,
+		"cacheReadTokens": 768,
+		"totalTokens": 190444,
+		"totalCost": 98.45
+	}
 }
 ```
 
